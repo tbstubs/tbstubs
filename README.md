@@ -2,7 +2,7 @@
 
 ## Data Engineer / Analytics Engineer | Python · SQL · dbt · Snowflake
 
-Systems engineer with 5+ years building and maintaining production data pipelines and infrastructure under live organizational stakes. Currently Business Systems Engineer at a Boston music conservatory, where a production Python pipeline I architected eliminated 150+ hours of manual reporting per year against $3M+ in annual tuition revenue.
+Systems engineer with 5+ years building and maintaining production data pipelines and infrastructure under live organizational stakes. Currently Business Systems Engineer at a Boston music conservatory, where a production Python pipeline I architected eliminated 150+ hours of manual reporting per year against $4M+ in annual tuition revenue.
 
 Based in Boston, MA.
 
